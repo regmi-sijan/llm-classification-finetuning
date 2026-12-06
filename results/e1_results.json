@@ -1,0 +1,42 @@
+{
+  "experiment": "E1",
+  "status": "succeeded",
+  "notebook_url": "https://www.kaggle.com/code/sijanregmi/llm-preference-e1-validated-cpu-baseline?scriptVersionId=378859956",
+  "kaggle_version": 3,
+  "selected_model": "Blend50",
+  "train_rows": 57477,
+  "fit_rows": 45772,
+  "validation_rows": 11705,
+  "split_sha256": "f1f66c867dea474a85ec113f7479c5a9c7815622cb486ffa51a6cebafd6d3b2f",
+  "validation": "single grouped holdout; first split of StratifiedGroupKFold(n_splits=5,shuffle=True,random_state=42)",
+  "validation_results_rounded": [
+    {
+      "model": "Blend50",
+      "log_loss": 1.020721,
+      "accuracy": 0.480906
+    },
+    {
+      "model": "TFIDF",
+      "log_loss": 1.0245,
+      "accuracy": 0.484579
+    },
+    {
+      "model": "Structure",
+      "log_loss": 1.033003,
+      "accuracy": 0.466382
+    },
+    {
+      "model": "ClassPrior",
+      "log_loss": 1.097808,
+      "accuracy": 0.345579
+    }
+  ],
+  "leaderboard_score": 1.02057,
+  "validation_log_loss": 1.0207214789967194,
+  "class_prior_log_loss": 1.0978080661662322,
+  "leaderboard_rank": 196,
+  "leaderboard_teams": 391,
+  "team_name": "CDP2",
+  "observed_date": "2026-12-06",
+  "leaderboard_url": "https://www.kaggle.com/competitions/llm-classification-finetuning/leaderboard"
+}

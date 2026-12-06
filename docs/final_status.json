@@ -1,0 +1,18 @@
+{
+  "project": "LLM Classification Finetuning",
+  "status": "finalized",
+  "finalized_date": "2026-12-06",
+  "final_model": "E1 Blend50",
+  "validation_log_loss": 1.0207214789967194,
+  "public_leaderboard_log_loss": 1.02057,
+  "e2_status": "completed; no validation improvement",
+  "e3_status": "cancelled while queued, before training",
+  "e3_relaunch_planned": false,
+  "submission_status": "E1 succeeded; no duplicate final submission needed",
+  "notebook_url": "https://www.kaggle.com/code/sijanregmi/llm-preference-e1-validated-cpu-baseline?scriptVersionId=378859956",
+  "source_sha256": {
+    "llm_e1.ipynb": "33b85cb7e0e91d559db928a35de0ee039c064cadbe8440f590340a11a657ec49",
+    "llm_e2.ipynb": "1f6961f2779f2c29f4339bf68c936939ab28ac40980b10b69bdcc4805d763c3b",
+    "llm_e3.ipynb": "adf153a38cc6f14bf026c80a63d3526236cbc74d4146d78d235d28e6263c65e9"
+  }
+}

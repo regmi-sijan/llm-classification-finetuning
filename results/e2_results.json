@@ -1,0 +1,40 @@
+{
+  "experiment": "E2",
+  "status": "succeeded",
+  "notebook_url": "https://www.kaggle.com/code/sijanregmi/llm-preference-e2-fine-tuned-encoder?scriptVersionId=379067057",
+  "kaggle_version": 1,
+  "model_id": "distilbert/distilbert-base-uncased",
+  "pretrained_revision": null,
+  "seed": 42,
+  "fit_rows": 45772,
+  "validation_rows": 11705,
+  "split_sha256": "f1f66c867dea474a85ec113f7479c5a9c7815622cb486ffa51a6cebafd6d3b2f",
+  "max_length": 384,
+  "prompt_tokens": 64,
+  "response_tokens": 158,
+  "epochs": 2,
+  "best_epoch": 2,
+  "e1_log_loss": 1.0207214789967194,
+  "e2_log_loss": 1.0458513533830431,
+  "delta_vs_E1": 0.025129874386323747,
+  "e1_e2_fixed50_log_loss": 1.0226170475379885,
+  "paired_prompt_group_bootstrap_95pct": [
+    0.019909378069880548,
+    0.030324218443695594
+  ],
+  "bootstrap_replicates": 1000,
+  "training_seconds": 626.407985456,
+  "total_notebook_seconds": 799.7,
+  "gpu_names": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "torch_version": "2.11.0+cu130",
+  "transformers_version": "5.20.2",
+  "all_encoder_weights_finetuned": true,
+  "full_data_refit": false,
+  "leaderboard_submitted": false,
+  "checkpoint_location": "Kaggle notebook version 1 output: encoder/model.safetensors",
+  "decision": "Keep E1 as incumbent: neither encoder-only nor fixed50 blend improves holdout log loss.",
+  "note": "Development holdout reused for epoch selection; bootstrap does not include selection optimism. Checkpoint trained on fit rows only. Revision hash unavailable in library metadata; saved checkpoint/tokenizer preserve the trained artifacts."
+}
